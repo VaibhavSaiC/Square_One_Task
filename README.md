@@ -1,0 +1,2 @@
+# Square_One_Task
+This is the repository for my submission for the problem statement given by the IITG.ai club. Contains both Task1 and Task2.
