@@ -1,0 +1,22 @@
+# Core Data & Visualization
+numpy>=1.24.0
+pandas>=2.0.0
+pyarrow>=14.0.0
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Deep Learning
+torch>=2.1.0
+
+# Machine Learning, Ensembling & Hyperparameter Tuning
+scikit-learn>=1.3.0
+catboost>=1.2.0
+optuna>=3.5.0
+joblib>=1.3.0
+
+# Chess Feature Engineering
+python-chess>=1.999
+
+# Jupyter / Notebook Utilities
+ipython>=8.0.0
+jupyter>=1.0.0
